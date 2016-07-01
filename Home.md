@@ -2,8 +2,8 @@
 
 ## Inhaltsverzeichnis
 1. Projektidee
-    1.1 Exposé
-    1.2 Use-Case Diagramm
+    * Exposé
+    * Use-Case Diagramm
 2. Definierung der Ressourcen
     * Überlegungen
     * Unsere Ressourcen
