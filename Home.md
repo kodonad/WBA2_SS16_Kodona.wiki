@@ -2,6 +2,5 @@
 
 ## Inhaltsverzeichnis
 1. Projektidee
-*  asdfasdf
-
+⋅⋅* asd
 
