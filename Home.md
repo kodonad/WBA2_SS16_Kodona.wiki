@@ -19,4 +19,4 @@
 **Gruppe:**            Kodona
 
 **Gruppenmitglieder:** Dennis Dick
-                       Pendolino Vincenzo
+    Pendolino Vincenzo
