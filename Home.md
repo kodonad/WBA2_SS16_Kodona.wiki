@@ -22,5 +22,5 @@
 
 **Idee:** Bibliothek Verleihsystem
 
-**Beschreibung:**
+**Beschreibung:**`<br>`
     Dieses System soll Struktur und Übersicht über das verleihen von Büchern und anderen Medien an der TH-Bibliotheken bringen.
