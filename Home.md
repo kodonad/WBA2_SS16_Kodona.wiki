@@ -16,7 +16,6 @@
 
 ### Exposé
 
-**Gruppe:**            Kodona
+**Gruppe:** Kodona
 
-**Gruppenmitglieder:** Dennis Dick
-    Pendolino Vincenzo
+**Gruppenmitglieder:** Dennis Dick, Pendolino Vincenzo
