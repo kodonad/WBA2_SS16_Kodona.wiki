@@ -10,6 +10,12 @@
 3. Anwendungslogik
     * Service
     * Dienstnutzers
+4. Ziele
+    * Muss Kriterien
+    * kann Kriterien
+5. Irrwege/Denkfehler
+    * Dienstnutzer
+6. Arbeitsmatrix
 
 
 # 1. Projektidee
@@ -35,3 +41,48 @@ Wenn das (z.B. Buch) nun in der Datenbank gefunden wurde und es sich im Verfügb
 ![alt text](https://github.com/kodonad/WBA2_SS16_Kodona/blob/pendolino/Projekt/use-case%20bibliothek.png "Logo Title Text 1")
 
 # 2. Definierung der Ressourcen
+
+## Überlegungen
+
+Wir haben ein Verleihsystem entwickelt das in der TH-Bibliothek genutzt werden soll, um dies zu Realisieren haben wir uns überlegt welche Ressourcen dafür notwendig sind, da haben wir uns für folgende Ressourcen entschieden.
+
+*User, Bücher, Hörbücher, eBooks, Bibliotheken*
+
+## Unsere Ressourcen
+
++ User
+    + Der User steht für den Nutzer des Systems oder auch anders gesagt der Kunde der sich ein Buch aus der Bibliothek ausleihen möchte.
++ Bücher
+    + Die Bücher sind die Objekte, die in den jeweiligen Bibliotheken zur Verfügung gestellt werden, und die Objekte die sich ein Nutzer/Kunde ausleihen kann.
++ Hörbücher
+    + Die Hörbücher sind die Objekte, die in den jeweiligen Bibliotheken zur Verfügung gestellt werden, und die Objekte die sich ein Nutzer/Kunde ausleihen kann.
++ eBooks
+    + Die eBooks sind die Objekte, die in den jeweiligen Bibliotheken zur Verfügung gestellt werden, und die Objekte die sich ein Nutzer/Kunde ausleihen kann.
++ Bibliothek
+   + Die Bibliothek ist für die Lagerung der Objekte zuständig.
+
+# 3. Anwendungslogik
+
+## Service
+
+Das System ist durchgehend für die Nutzer Online mit einer immer Aktuellen Datenbank aller Bücher, Hörbücher und eBooks und deren Informationen in allen TH-Bibliotheken.
+
+## Dienstnutzers
+
+Die Nutzung dieses System ist so angelegt, dass sich ein Kunde Online in das Bibliotheken System Anmelden muss wodurch er Zugang zur Datenbank bekommt. Der Nutzer kann nun das gewünschte Buch, Hörbuch oder eBook im System suchen, ist die suche Erfolgreich erscheinen alle Exemplare mit Informationen wie ISBN, Autor, Erscheinungsjahr, deren Status (Verliehen oder Verfügbar) und in welcher Bibliothek das Buch, Hörbuch, eBook befindet.
+
+Nun kann der Nutzer sich das Buch Reservieren lassen und in der Bibliothek abholen.
+
+# 4. Ziele
+
+## Muss Kriterien
+
+## Kann Kriterien
+
+# 5. Irrwege/Denkfehler
+
+## Dienstnutzer
+
+# 6. Arbeitsmatrix
+
+
