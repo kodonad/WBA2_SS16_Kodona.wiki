@@ -19,3 +19,7 @@
 **Gruppe:** Kodona
 
 **Gruppenmitglieder:** Dennis Dick, Pendolino Vincenzo
+
+**Idee:** Bibliothek Verleihsystem
+
+**Beschreibung:**
