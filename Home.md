@@ -11,10 +11,7 @@
     * Service
     * Dienstnutzers
 4. Ziele
-    * Muss Kriterien
-    * kann Kriterien
 5. Irrwege/Denkfehler
-    * Dienstnutzer
 6. Arbeitsmatrix
 
 
@@ -75,14 +72,19 @@ Nun kann der Nutzer sich das Buch Reservieren lassen und in der Bibliothek abhol
 
 # 4. Ziele
 
-## Muss Kriterien
+Unser Ziel ist es, dass ein Eintrag entsteht, wenn ein Nutzer sich ein Buch,Hörbuch oder eBook "ausleiht" und das auch ausgegeben werden kann.
 
-## Kann Kriterien
+Bei Fehlerhaften Eingaben und Ausgaben soll das System mit verständlichen Fehlermeldungen reagieren.
 
 # 5. Irrwege/Denkfehler
 
-## Dienstnutzer
+Zusammenfassung folgt.....
 
 # 6. Arbeitsmatrix
 
-
+| Aufgaben | Dennis | Vincenzo |
+| ------------- |:-------------:| -----:|
+| Dokumentation      |  |  |
+| Client-Programmierung |  |  |
+| Server-Programmierung |  |  |
+| View-Programmierung |  |  |
