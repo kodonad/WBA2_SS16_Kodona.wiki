@@ -84,7 +84,6 @@ Zusammenfassung folgt.....
 
 | Aufgaben | Dennis | Vincenzo |
 | ------------- |:-------------:| -----:|
-| Dokumentation      |  |  |
-| Client-Programmierung |  |  |
-| Server-Programmierung |  |  |
-| View-Programmierung |  |  |
+| Dokumentation | 30 | 70 |
+| Dienstgeber | 70 | 30 |
+| Dienstnutzer | 70 | 30 |
