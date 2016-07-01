@@ -10,4 +10,13 @@
 3. Anwendungslogik
     * Service
     * Dienstnutzers
-4. 
+
+
+## Projektidee
+
+### Exposé
+
+**Gruppe:**            Kodona
+
+**Gruppenmitglieder:** Dennis Dick
+                       Pendolino Vincenzo
